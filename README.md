@@ -257,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/saketh-varma06/Leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/saketh-varma06/Leetcode/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/saketh-varma06/Leetcode/tree/master/0231-power-of-two) |
+| [0263-ugly-number](https://github.com/saketh-varma06/Leetcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/saketh-varma06/Leetcode/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/saketh-varma06/Leetcode/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/saketh-varma06/Leetcode/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
