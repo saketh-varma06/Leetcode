@@ -11,28 +11,32 @@
  */
 class Solution {
 public:
-    void solve(vector<vector<int>>&ans, TreeNode * root,int level){
-        if(root==NULL){
-            return;
-        }
-        if(ans.size()==level){
-            ans.push_back({});
-        }
-        if(level%2==0){
-            ans[level].push_back(root->val);
-        }
-        else{
-            ans[level].insert(ans[level].begin(),root->val);
-        }
-        solve(ans,root->left,level+1);
-        solve(ans,root->right,level+1);
-    }
     vector<vector<int>> zigzagLevelOrder(TreeNode* root) {
-        vector<vector<int>>ans;
-        if(root==NULL){
-            return ans;
+        vector<vector<int>> result;
+        if (root == NULL) {
+            return result;
         }
-        solve(ans,root,0);
-        return ans;
+        queue<TreeNode*> nodesQueue;
+        nodesQueue.push(root);
+        bool leftToRight = true;
+        while (!nodesQueue.empty()) {
+            int size = nodesQueue.size();
+            vector<int> row(size);
+            for (int i = 0; i < size; i++) {
+                TreeNode* node = nodesQueue.front();
+                nodesQueue.pop();
+                int index = leftToRight ? i : (size - 1 - i);
+                row[index] = node->val;
+                if (node->left) {
+                    nodesQueue.push(node->left);
+                }
+                if (node->right) {
+                    nodesQueue.push(node->right);
+                }
+            }
+            leftToRight = !leftToRight;
+            result.push_back(row);
+        }
+        return result;
     }
 };
